@@ -1,0 +1,30 @@
+# Everything the app needs except kraken itself (build.bat installs kraken
+# with --no-deps, because its coremltools requirement has no Windows build)
+click>=8.1,<8.3
+htrmopo~=0.6
+iso639-lang
+jinja2~=3.1.6
+jsonschema
+lightning==2.6.6
+lxml
+numpy<2.5
+packaging
+pillow>=9.2.0
+platformdirs
+protobuf>=3.0.0
+pyarrow
+regex
+requests
+rich<14.1.0
+safetensors~=0.7.0
+scikit-image>=0.25.2,<0.27
+scikit-learn~=1.7.2
+scipy>=1.15.3,<1.17
+shapely~=2.1.2
+threadpoolctl~=3.6.0
+torch>=2.9.0,<=2.14
+torchmetrics>=1.1.0
+torchvision
+pypdfium2
+pyspellchecker
+pyinstaller
